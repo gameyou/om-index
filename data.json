@@ -4,9 +4,9 @@
   "base_start": "2025-01-01",
   "base_date": "2025-01-06",
   "base_value": 100,
-  "latest_date": "2026-11-24",
-  "latest_value": 104.15,
-  "updated_at": "2026-11-26 02:47:44 JST",
+  "latest_date": "2026-11-25",
+  "latest_value": 106.33,
+  "updated_at": "2026-11-27 02:31:15 JST",
   "stocks": [
     "ヤクルト本社",
     "日清食品HD",
@@ -28,14 +28,14 @@
     "フィックスターズ": 32252858
   },
   "latest_weights_percent": {
-    "ヤクルト本社": 7.9,
-    "日清食品HD": 7.73,
-    "アサヒGHD": 24.9,
-    "共立メンテナンス": 3.23,
-    "積水化学工業": 10.01,
-    "ゴールドウイン": 2.86,
-    "富士フイルムHD": 42.91,
-    "フィックスターズ": 0.45
+    "ヤクルト本社": 7.93,
+    "日清食品HD": 7.74,
+    "アサヒGHD": 25.14,
+    "共立メンテナンス": 3.25,
+    "積水化学工業": 9.91,
+    "ゴールドウイン": 2.84,
+    "富士フイルムHD": 42.75,
+    "フィックスターズ": 0.42
   },
   "components": [
     {
@@ -43,72 +43,72 @@
       "ticker": "2267.T",
       "shares": 292104288,
       "base_price": 2941.0,
-      "latest_price": 2828.5,
-      "latest_market_cap": 826216978608.0,
-      "latest_weight_percent": 7.9
+      "latest_price": 2900.0,
+      "latest_market_cap": 847102435200.0,
+      "latest_weight_percent": 7.93
     },
     {
       "name": "日清食品HD",
       "ticker": "2897.T",
       "shares": 287057156,
       "base_price": 3759.0,
-      "latest_price": 2814.0,
-      "latest_market_cap": 807778836984.0,
-      "latest_weight_percent": 7.73
+      "latest_price": 2880.0,
+      "latest_market_cap": 826724609280.0,
+      "latest_weight_percent": 7.74
     },
     {
       "name": "アサヒGHD",
       "ticker": "2502.T",
       "shares": 1462866952,
       "base_price": 1609.5,
-      "latest_price": 1780.0,
-      "latest_market_cap": 2603903174560.0,
-      "latest_weight_percent": 24.9
+      "latest_price": 1834.5,
+      "latest_market_cap": 2683629423444.0,
+      "latest_weight_percent": 25.14
     },
     {
       "name": "共立メンテナンス",
       "ticker": "9616.T",
       "shares": 87730913,
       "base_price": 2911.5,
-      "latest_price": 3852.0,
-      "latest_market_cap": 337939476876.0,
-      "latest_weight_percent": 3.23
+      "latest_price": 3957.0,
+      "latest_market_cap": 347151222741.0,
+      "latest_weight_percent": 3.25
     },
     {
       "name": "積水化学工業",
       "ticker": "4204.T",
       "shares": 403705986,
       "base_price": 2678.0,
-      "latest_price": 2594.0,
-      "latest_market_cap": 1047213327684.0,
-      "latest_weight_percent": 10.01
+      "latest_price": 2621.5,
+      "latest_market_cap": 1058315242299.0,
+      "latest_weight_percent": 9.91
     },
     {
       "name": "ゴールドウイン",
       "ticker": "8111.T",
       "shares": 136740731,
       "base_price": 2874.67,
-      "latest_price": 2184.5,
-      "latest_market_cap": 298710126869.5,
-      "latest_weight_percent": 2.86
+      "latest_price": 2220.0,
+      "latest_market_cap": 303564422820.0,
+      "latest_weight_percent": 2.84
     },
     {
       "name": "富士フイルムHD",
       "ticker": "4901.T",
       "shares": 1205328866,
       "base_price": 3277.0,
-      "latest_price": 3723.0,
-      "latest_market_cap": 4487439368118.0,
-      "latest_weight_percent": 42.91
+      "latest_price": 3787.0,
+      "latest_market_cap": 4564580415542.0,
+      "latest_weight_percent": 42.75
     },
     {
       "name": "フィックスターズ",
       "ticker": "3687.T",
       "shares": 32252858,
       "base_price": 2117.0,
-      "latest_price": 1472.0,
-      "latest_market_cap": 47476206976.0,
-      "latest_weight_percent": 0.45
+      "latest_price": 1404.0,
+      "latest_market_cap": 45283012632.0,
+      "latest_weight_percent": 0.42
     }
   ],
   "daily": {
@@ -571,7 +571,8 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-11-25"
     ],
     "values": [
       100.0,
@@ -1032,7 +1033,8 @@
       104.28,
       105.27,
       103.79,
-      104.15
+      104.15,
+      106.33
     ]
   },
   "weekly": {
@@ -1236,7 +1238,7 @@
       98.05,
       104.3,
       103.79,
-      104.15
+      106.33
     ]
   },
   "monthly": {
@@ -1288,7 +1290,7 @@
       99.26,
       96.07,
       99.7,
-      104.15
+      106.33
     ]
   }
 }
