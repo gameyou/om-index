@@ -4,9 +4,9 @@
   "base_start": "2025-01-01",
   "base_date": "2025-01-06",
   "base_value": 100,
-  "latest_date": "2026-11-26",
-  "latest_value": 105.92,
-  "updated_at": "2026-11-28 02:12:53 JST",
+  "latest_date": "2026-11-27",
+  "latest_value": 105.64,
+  "updated_at": "2026-12-01 04:56:32 JST",
   "stocks": [
     "ヤクルト本社",
     "日清食品HD",
@@ -28,14 +28,14 @@
     "フィックスターズ": 32252858
   },
   "latest_weights_percent": {
-    "ヤクルト本社": 7.67,
+    "ヤクルト本社": 7.62,
     "日清食品HD": 7.69,
-    "アサヒGHD": 24.62,
-    "共立メンテナンス": 3.32,
-    "積水化学工業": 9.95,
-    "ゴールドウイン": 2.85,
-    "富士フイルムHD": 43.48,
-    "フィックスターズ": 0.43
+    "アサヒGHD": 24.46,
+    "共立メンテナンス": 3.3,
+    "積水化学工業": 10.03,
+    "ゴールドウイン": 2.83,
+    "富士フイルムHD": 43.61,
+    "フィックスターズ": 0.46
   },
   "components": [
     {
@@ -43,17 +43,17 @@
       "ticker": "2267.T",
       "shares": 292104288,
       "base_price": 2941.0,
-      "latest_price": 2791.5,
-      "latest_market_cap": 815409119952.0,
-      "latest_weight_percent": 7.67
+      "latest_price": 2766.0,
+      "latest_market_cap": 807960460608.0,
+      "latest_weight_percent": 7.62
     },
     {
       "name": "日清食品HD",
       "ticker": "2897.T",
       "shares": 287057156,
       "base_price": 3759.0,
-      "latest_price": 2849.5,
-      "latest_market_cap": 817969366022.0,
+      "latest_price": 2840.5,
+      "latest_market_cap": 815385851618.0,
       "latest_weight_percent": 7.69
     },
     {
@@ -61,54 +61,54 @@
       "ticker": "2502.T",
       "shares": 1462866952,
       "base_price": 1609.5,
-      "latest_price": 1789.5,
-      "latest_market_cap": 2617800410604.0,
-      "latest_weight_percent": 24.62
+      "latest_price": 1773.5,
+      "latest_market_cap": 2594394539372.0,
+      "latest_weight_percent": 24.46
     },
     {
       "name": "共立メンテナンス",
       "ticker": "9616.T",
       "shares": 87730913,
       "base_price": 2911.5,
-      "latest_price": 4022.0,
-      "latest_market_cap": 352853732086.0,
-      "latest_weight_percent": 3.32
+      "latest_price": 3984.0,
+      "latest_market_cap": 349519957392.0,
+      "latest_weight_percent": 3.3
     },
     {
       "name": "積水化学工業",
       "ticker": "4204.T",
       "shares": 403705986,
       "base_price": 2678.0,
-      "latest_price": 2620.0,
-      "latest_market_cap": 1057709683320.0,
-      "latest_weight_percent": 9.95
+      "latest_price": 2636.0,
+      "latest_market_cap": 1064168979096.0,
+      "latest_weight_percent": 10.03
     },
     {
       "name": "ゴールドウイン",
       "ticker": "8111.T",
       "shares": 136740731,
       "base_price": 2874.67,
-      "latest_price": 2217.0,
-      "latest_market_cap": 303154200627.0,
-      "latest_weight_percent": 2.85
+      "latest_price": 2198.0,
+      "latest_market_cap": 300556126738.0,
+      "latest_weight_percent": 2.83
     },
     {
       "name": "富士フイルムHD",
       "ticker": "4901.T",
       "shares": 1205328866,
       "base_price": 3277.0,
-      "latest_price": 3836.0,
-      "latest_market_cap": 4623641529976.0,
-      "latest_weight_percent": 43.48
+      "latest_price": 3838.0,
+      "latest_market_cap": 4626052187708.0,
+      "latest_weight_percent": 43.61
     },
     {
       "name": "フィックスターズ",
       "ticker": "3687.T",
       "shares": 32252858,
       "base_price": 2117.0,
-      "latest_price": 1429.0,
-      "latest_market_cap": 46089334082.0,
-      "latest_weight_percent": 0.43
+      "latest_price": 1514.0,
+      "latest_market_cap": 48830827012.0,
+      "latest_weight_percent": 0.46
     }
   ],
   "daily": {
@@ -573,7 +573,8 @@
       "2026-11-20",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-27"
     ],
     "values": [
       100.0,
@@ -1036,7 +1037,8 @@
       103.79,
       104.15,
       106.33,
-      105.92
+      105.92,
+      105.64
     ]
   },
   "weekly": {
@@ -1240,7 +1242,7 @@
       98.05,
       104.3,
       103.79,
-      105.92
+      105.64
     ]
   },
   "monthly": {
@@ -1292,7 +1294,7 @@
       99.26,
       96.07,
       99.7,
-      105.92
+      105.64
     ]
   }
 }
