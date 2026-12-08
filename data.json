@@ -4,9 +4,9 @@
   "base_start": "2025-01-01",
   "base_date": "2025-01-06",
   "base_value": 100,
-  "latest_date": "2026-12-04",
-  "latest_value": 108.29,
-  "updated_at": "2026-12-08 05:29:43 JST",
+  "latest_date": "2026-12-07",
+  "latest_value": 107.13,
+  "updated_at": "2026-12-09 04:17:51 JST",
   "stocks": [
     "ヤクルト本社",
     "日清食品HD",
@@ -28,14 +28,14 @@
     "フィックスターズ": 32252858
   },
   "latest_weights_percent": {
-    "ヤクルト本社": 7.6,
-    "日清食品HD": 7.62,
-    "アサヒGHD": 24.59,
-    "共立メンテナンス": 3.32,
-    "積水化学工業": 9.98,
-    "ゴールドウイン": 2.68,
-    "富士フイルムHD": 43.7,
-    "フィックスターズ": 0.51
+    "ヤクルト本社": 7.68,
+    "日清食品HD": 7.64,
+    "アサヒGHD": 24.73,
+    "共立メンテナンス": 3.31,
+    "積水化学工業": 10.03,
+    "ゴールドウイン": 2.7,
+    "富士フイルムHD": 43.41,
+    "フィックスターズ": 0.49
   },
   "components": [
     {
@@ -43,72 +43,72 @@
       "ticker": "2267.T",
       "shares": 292104288,
       "base_price": 2941.0,
-      "latest_price": 2827.5,
-      "latest_market_cap": 825924874320.0,
-      "latest_weight_percent": 7.6
+      "latest_price": 2829.0,
+      "latest_market_cap": 826363030752.0,
+      "latest_weight_percent": 7.68
     },
     {
       "name": "日清食品HD",
       "ticker": "2897.T",
       "shares": 287057156,
       "base_price": 3759.0,
-      "latest_price": 2886.0,
-      "latest_market_cap": 828446952216.0,
-      "latest_weight_percent": 7.62
+      "latest_price": 2863.5,
+      "latest_market_cap": 821988166206.0,
+      "latest_weight_percent": 7.64
     },
     {
       "name": "アサヒGHD",
       "ticker": "2502.T",
       "shares": 1462866952,
       "base_price": 1609.5,
-      "latest_price": 1827.5,
-      "latest_market_cap": 2673389354780.0,
-      "latest_weight_percent": 24.59
+      "latest_price": 1818.0,
+      "latest_market_cap": 2659492118736.0,
+      "latest_weight_percent": 24.73
     },
     {
       "name": "共立メンテナンス",
       "ticker": "9616.T",
       "shares": 87730913,
       "base_price": 2911.5,
-      "latest_price": 4117.0,
-      "latest_market_cap": 361188168821.0,
-      "latest_weight_percent": 3.32
+      "latest_price": 4064.0,
+      "latest_market_cap": 356538430432.0,
+      "latest_weight_percent": 3.31
     },
     {
       "name": "積水化学工業",
       "ticker": "4204.T",
       "shares": 403705986,
       "base_price": 2678.0,
-      "latest_price": 2689.0,
-      "latest_market_cap": 1085565396354.0,
-      "latest_weight_percent": 9.98
+      "latest_price": 2673.0,
+      "latest_market_cap": 1079106100578.0,
+      "latest_weight_percent": 10.03
     },
     {
       "name": "ゴールドウイン",
       "ticker": "8111.T",
       "shares": 136740731,
       "base_price": 2874.67,
-      "latest_price": 2135.0,
-      "latest_market_cap": 291941460685.0,
-      "latest_weight_percent": 2.68
+      "latest_price": 2125.0,
+      "latest_market_cap": 290574053375.0,
+      "latest_weight_percent": 2.7
     },
     {
       "name": "富士フイルムHD",
       "ticker": "4901.T",
       "shares": 1205328866,
       "base_price": 3277.0,
-      "latest_price": 3942.0,
-      "latest_market_cap": 4751406389772.0,
-      "latest_weight_percent": 43.7
+      "latest_price": 3874.0,
+      "latest_market_cap": 4669444026884.0,
+      "latest_weight_percent": 43.41
     },
     {
       "name": "フィックスターズ",
       "ticker": "3687.T",
       "shares": 32252858,
       "base_price": 2117.0,
-      "latest_price": 1713.0,
-      "latest_market_cap": 55249145754.0,
-      "latest_weight_percent": 0.51
+      "latest_price": 1628.0,
+      "latest_market_cap": 52507652824.0,
+      "latest_weight_percent": 0.49
     }
   ],
   "daily": {
@@ -579,7 +579,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "values": [
       100.0,
@@ -1048,7 +1049,8 @@
       105.45,
       106.37,
       107.33,
-      108.29
+      108.29,
+      107.13
     ]
   },
   "weekly": {
@@ -1152,7 +1154,8 @@
       "2026-11-13",
       "2026-11-20",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-11"
     ],
     "values": [
       98.79,
@@ -1254,7 +1257,8 @@
       104.3,
       103.79,
       105.64,
-      108.29
+      108.29,
+      107.13
     ]
   },
   "monthly": {
@@ -1308,7 +1312,7 @@
       96.07,
       99.7,
       104.62,
-      108.29
+      107.13
     ]
   }
 }
