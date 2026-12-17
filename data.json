@@ -4,9 +4,9 @@
   "base_start": "2025-01-01",
   "base_date": "2025-01-06",
   "base_value": 100,
-  "latest_date": "2026-12-15",
-  "latest_value": 108.07,
-  "updated_at": "2026-12-17 02:46:14 JST",
+  "latest_date": "2026-12-17",
+  "latest_value": 107.35,
+  "updated_at": "2026-12-17 22:58:04 JST",
   "stocks": [
     "ヤクルト本社",
     "日清食品HD",
@@ -28,14 +28,14 @@
     "フィックスターズ": 32252858
   },
   "latest_weights_percent": {
-    "ヤクルト本社": 7.72,
-    "日清食品HD": 7.55,
-    "アサヒGHD": 24.38,
-    "共立メンテナンス": 3.51,
-    "積水化学工業": 9.93,
-    "ゴールドウイン": 2.67,
-    "富士フイルムHD": 43.78,
-    "フィックスターズ": 0.45
+    "ヤクルト本社": 7.62,
+    "日清食品HD": 7.42,
+    "アサヒGHD": 24.33,
+    "共立メンテナンス": 3.54,
+    "積水化学工業": 9.84,
+    "ゴールドウイン": 2.61,
+    "富士フイルムHD": 44.17,
+    "フィックスターズ": 0.47
   },
   "components": [
     {
@@ -43,72 +43,72 @@
       "ticker": "2267.T",
       "shares": 292104288,
       "base_price": 2941.0,
-      "latest_price": 2868.0,
-      "latest_market_cap": 837755097984.0,
-      "latest_weight_percent": 7.72
+      "latest_price": 2811.5,
+      "latest_market_cap": 821251205712.0,
+      "latest_weight_percent": 7.62
     },
     {
       "name": "日清食品HD",
       "ticker": "2897.T",
       "shares": 287057156,
       "base_price": 3759.0,
-      "latest_price": 2855.5,
-      "latest_market_cap": 819691708958.0,
-      "latest_weight_percent": 7.55
+      "latest_price": 2786.0,
+      "latest_market_cap": 799741236616.0,
+      "latest_weight_percent": 7.42
     },
     {
       "name": "アサヒGHD",
       "ticker": "2502.T",
       "shares": 1462866952,
       "base_price": 1609.5,
-      "latest_price": 1808.5,
-      "latest_market_cap": 2645594882692.0,
-      "latest_weight_percent": 24.38
+      "latest_price": 1792.5,
+      "latest_market_cap": 2622189011460.0,
+      "latest_weight_percent": 24.33
     },
     {
       "name": "共立メンテナンス",
       "ticker": "9616.T",
       "shares": 87730913,
       "base_price": 2911.5,
-      "latest_price": 4337.0,
-      "latest_market_cap": 380488969681.0,
-      "latest_weight_percent": 3.51
+      "latest_price": 4348.0,
+      "latest_market_cap": 381454009724.0,
+      "latest_weight_percent": 3.54
     },
     {
       "name": "積水化学工業",
       "ticker": "4204.T",
       "shares": 403705986,
       "base_price": 2678.0,
-      "latest_price": 2670.0,
-      "latest_market_cap": 1077894982620.0,
-      "latest_weight_percent": 9.93
+      "latest_price": 2627.0,
+      "latest_market_cap": 1060535625222.0,
+      "latest_weight_percent": 9.84
     },
     {
       "name": "ゴールドウイン",
       "ticker": "8111.T",
       "shares": 136740731,
       "base_price": 2874.67,
-      "latest_price": 2118.5,
-      "latest_market_cap": 289685238623.5,
-      "latest_weight_percent": 2.67
+      "latest_price": 2059.5,
+      "latest_market_cap": 281617535494.5,
+      "latest_weight_percent": 2.61
     },
     {
       "name": "富士フイルムHD",
       "ticker": "4901.T",
       "shares": 1205328866,
       "base_price": 3277.0,
-      "latest_price": 3941.0,
-      "latest_market_cap": 4750201060906.0,
-      "latest_weight_percent": 43.78
+      "latest_price": 3950.0,
+      "latest_market_cap": 4761049020700.0,
+      "latest_weight_percent": 44.17
     },
     {
       "name": "フィックスターズ",
       "ticker": "3687.T",
       "shares": 32252858,
       "base_price": 2117.0,
-      "latest_price": 1515.0,
-      "latest_market_cap": 48863079870.0,
-      "latest_weight_percent": 0.45
+      "latest_price": 1577.0,
+      "latest_market_cap": 50862757066.0,
+      "latest_weight_percent": 0.47
     }
   ],
   "daily": {
@@ -586,7 +586,9 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17"
     ],
     "values": [
       100.0,
@@ -1062,7 +1064,9 @@
       108.32,
       106.89,
       108.54,
-      108.07
+      108.07,
+      106.99,
+      107.35
     ]
   },
   "weekly": {
@@ -1272,7 +1276,7 @@
       105.64,
       108.29,
       106.89,
-      108.07
+      107.35
     ]
   },
   "monthly": {
@@ -1326,7 +1330,7 @@
       96.07,
       99.7,
       104.62,
-      108.07
+      107.35
     ]
   }
 }
