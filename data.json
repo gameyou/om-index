@@ -4,9 +4,9 @@
   "base_start": "2025-01-01",
   "base_date": "2025-01-06",
   "base_value": 100,
-  "latest_date": "2026-12-25",
-  "latest_value": 111.51,
-  "updated_at": "2026-12-29 02:29:18 JST",
+  "latest_date": "2026-12-28",
+  "latest_value": 111.54,
+  "updated_at": "2026-12-30 00:36:47 JST",
   "stocks": [
     "ヤクルト本社",
     "日清食品HD",
@@ -28,13 +28,13 @@
     "フィックスターズ": 32252858
   },
   "latest_weights_percent": {
-    "ヤクルト本社": 7.26,
-    "日清食品HD": 7.28,
-    "アサヒGHD": 23.26,
-    "共立メンテナンス": 3.33,
-    "積水化学工業": 9.81,
+    "ヤクルト本社": 7.37,
+    "日清食品HD": 7.29,
+    "アサヒGHD": 23.25,
+    "共立メンテナンス": 3.37,
+    "積水化学工業": 9.74,
     "ゴールドウイン": 2.48,
-    "富士フイルムHD": 46.08,
+    "富士フイルムHD": 46.01,
     "フィックスターズ": 0.5
   },
   "components": [
@@ -43,18 +43,18 @@
       "ticker": "2267.T",
       "shares": 292104288,
       "base_price": 2941.0,
-      "latest_price": 2784.0,
-      "latest_market_cap": 813218337792.0,
-      "latest_weight_percent": 7.26
+      "latest_price": 2826.5,
+      "latest_market_cap": 825632770032.0,
+      "latest_weight_percent": 7.37
     },
     {
       "name": "日清食品HD",
       "ticker": "2897.T",
       "shares": 287057156,
       "base_price": 3759.0,
-      "latest_price": 2837.5,
-      "latest_market_cap": 814524680150.0,
-      "latest_weight_percent": 7.28
+      "latest_price": 2843.0,
+      "latest_market_cap": 816103494508.0,
+      "latest_weight_percent": 7.29
     },
     {
       "name": "アサヒGHD",
@@ -63,33 +63,33 @@
       "base_price": 1609.5,
       "latest_price": 1780.0,
       "latest_market_cap": 2603903174560.0,
-      "latest_weight_percent": 23.26
+      "latest_weight_percent": 23.25
     },
     {
       "name": "共立メンテナンス",
       "ticker": "9616.T",
       "shares": 87730913,
       "base_price": 2911.5,
-      "latest_price": 4256.0,
-      "latest_market_cap": 373382765728.0,
-      "latest_weight_percent": 3.33
+      "latest_price": 4297.0,
+      "latest_market_cap": 376979733161.0,
+      "latest_weight_percent": 3.37
     },
     {
       "name": "積水化学工業",
       "ticker": "4204.T",
       "shares": 403705986,
       "base_price": 2678.0,
-      "latest_price": 2722.0,
-      "latest_market_cap": 1098887693892.0,
-      "latest_weight_percent": 9.81
+      "latest_price": 2702.5,
+      "latest_market_cap": 1091015427165.0,
+      "latest_weight_percent": 9.74
     },
     {
       "name": "ゴールドウイン",
       "ticker": "8111.T",
       "shares": 136740731,
       "base_price": 2874.67,
-      "latest_price": 2031.5,
-      "latest_market_cap": 277788795026.5,
+      "latest_price": 2027.5,
+      "latest_market_cap": 277241832102.5,
       "latest_weight_percent": 2.48
     },
     {
@@ -97,9 +97,9 @@
       "ticker": "4901.T",
       "shares": 1205328866,
       "base_price": 3277.0,
-      "latest_price": 4280.0,
-      "latest_market_cap": 5158807546480.0,
-      "latest_weight_percent": 46.08
+      "latest_price": 4275.0,
+      "latest_market_cap": 5152780902150.0,
+      "latest_weight_percent": 46.01
     },
     {
       "name": "フィックスターズ",
@@ -594,7 +594,8 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-24",
-      "2026-12-25"
+      "2026-12-25",
+      "2026-12-28"
     ],
     "values": [
       100.0,
@@ -1078,7 +1079,8 @@
       110.82,
       109.91,
       110.99,
-      111.51
+      111.51,
+      111.54
     ]
   },
   "weekly": {
@@ -1185,7 +1187,8 @@
       "2026-12-04",
       "2026-12-11",
       "2026-12-18",
-      "2026-12-25"
+      "2026-12-25",
+      "2027-01-01"
     ],
     "values": [
       98.79,
@@ -1290,7 +1293,8 @@
       108.29,
       106.89,
       107.54,
-      111.51
+      111.51,
+      111.54
     ]
   },
   "monthly": {
@@ -1344,7 +1348,7 @@
       96.07,
       99.7,
       104.62,
-      111.51
+      111.54
     ]
   }
 }
